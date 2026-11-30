@@ -5888,7 +5888,7 @@ dependencies = [
 [[package]]
 name = "tracing-batteries"
 version = "0.1.0"
-source = "git+https://github.com/sierrasoftworks/tracing-batteries-rs.git?rev=4d2447363a3030438dfae33e5079d17af3172ace#4d2447363a3030438dfae33e5079d17af3172ace"
+source = "git+https://github.com/sierrasoftworks/tracing-batteries-rs.git?rev=e288d2ba169f1e3b6e9483469e846c78b3f334e8#e288d2ba169f1e3b6e9483469e846c78b3f334e8"
 dependencies = [
  "human-errors",
  "reqwest 0.12.28",
