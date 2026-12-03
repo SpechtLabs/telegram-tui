@@ -131,11 +131,15 @@ jobs:
       # against LLVM's libc++, which the Ubuntu image does not ship, so every
       # binary that loads it dies with "libc++.so.1: cannot open shared object
       # file". This is a real runtime dependency for Linux users too, not a CI
-      # quirk — see the platform note in README.md. libc++ in turn needs LLVM's
-      # libunwind (libunwind.so.1). Up to Ubuntu 24.04 libc++1 pulled it in
-      # through libc++1-NN -> libunwind-NN; from 26.04 (ubuntu-latest since
-      # late 2026) libc++1 no longer depends on it and it ships separately as
-      # llvm-libunwind1, so it is named here explicitly.
+      # quirk — see the platform note in README.md.
+      #
+      # TDLib also links LLVM's libunwind.so.1 directly. Through Ubuntu 24.04
+      # libc++abi1 depended on it, so it arrived without being asked for; on
+      # 26.04 (ubuntu-latest since November 2026) LLVM 22's libc++abi uses
+      # libgcc's unwinder instead, and every test binary died with
+      # "libunwind.so.1: cannot open shared object file". llvm-libunwind1 is
+      # the same toolchain's package for it. Not `libunwind8`: that is the
+      # unrelated nongnu libunwind, soname .so.8.
       - name: Install libc++ (Linux TDLib runtime dependency)
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y libc++1 libc++abi1 llvm-libunwind1
