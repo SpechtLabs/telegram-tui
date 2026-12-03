@@ -1,0 +1,8 @@
+# actionlint's table of GitHub-hosted runner labels is compiled in, and the
+# pinned release (1.7.12, see .mise.toml) predates the ubuntu-26.04 image,
+# so it reports the label as unknown. ubuntu-26.04 is a real GitHub-hosted
+# image (ubuntu-latest resolves to it), which release.yaml uses for its
+# gh/release-please jobs. Drop this once actionlint knows the label.
+self-hosted-runner:
+  labels:
+    - ubuntu-26.04

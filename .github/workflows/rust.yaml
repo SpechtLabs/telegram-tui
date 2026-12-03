@@ -131,10 +131,14 @@ jobs:
       # against LLVM's libc++, which the Ubuntu image does not ship, so every
       # binary that loads it dies with "libc++.so.1: cannot open shared object
       # file". This is a real runtime dependency for Linux users too, not a CI
-      # quirk — see the platform note in README.md.
+      # quirk — see the platform note in README.md. libc++ in turn needs LLVM's
+      # libunwind (libunwind.so.1). Up to Ubuntu 24.04 libc++1 pulled it in
+      # through libc++1-NN -> libunwind-NN; from 26.04 (ubuntu-latest since
+      # late 2026) libc++1 no longer depends on it and it ships separately as
+      # llvm-libunwind1, so it is named here explicitly.
       - name: Install libc++ (Linux TDLib runtime dependency)
         if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libc++1 libc++abi1
+        run: sudo apt-get update && sudo apt-get install -y libc++1 libc++abi1 llvm-libunwind1
 
       # The backstop for the two caches disagreeing (.mise.toml explains the
       # task). It runs before rust-cache, whose first act is a cargo call.
