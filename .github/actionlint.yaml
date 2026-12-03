@@ -1,0 +1,12 @@
+# actionlint reads this file on its own; `mise run actionlint` passes no flags.
+#
+# `ubuntu-26.04` is a GitHub-hosted runner (it is what `ubuntu-latest`
+# resolves to since the November 2026 image rollover), but actionlint 1.7.12
+# ships a hard-coded label list that predates it and rejects release.yaml's
+# three jobs as "label is unknown". Declaring it here is actionlint's own
+# escape hatch for labels it doesn't know. Drop the entry once a release of
+# actionlint lists ubuntu-26.04 itself; leaving it is harmless, but it also
+# hides a typo in exactly this label.
+self-hosted-runner:
+  labels:
+    - ubuntu-26.04
