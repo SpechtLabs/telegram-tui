@@ -27,14 +27,14 @@ etcetera = "=0.11.0"
 # KeePassXC) — see `keychain::db_key`, which has no fallback for its absence.
 keyring = "=4.2.0"
 arboard = "=3.7.0"
-rand = "=0.10.4"
+rand = "=0.10.5"
 serde = { workspace = true }
 serde_json = { workspace = true }
 toml = "=1.2.3"
 tracing = { workspace = true }
 tracing-subscriber = { version = "=0.3.23", features = ["env-filter", "registry"] }
 tracing-appender = "=0.2.5"
-tracing-batteries = { git = "https://github.com/sierrasoftworks/tracing-batteries-rs.git", rev = "47fab0cab8e41984a9706488b6527ac135ba1853", default-features = false, features = ["sentry", "human_errors"] }
+tracing-batteries = { git = "https://github.com/sierrasoftworks/tracing-batteries-rs.git", rev = "6be937132393d20ed00c42e035ed40bb5f3d3454", default-features = false, features = ["sentry", "human_errors"] }
 # Named directly only to turn features on. `tracing-batteries` depends on
 # sentry with `default-features = false`, which drops `panic`, `backtrace`,
 # `contexts` and `debug-images` — i.e. everything that makes a *crash*
