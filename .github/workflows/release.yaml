@@ -183,7 +183,7 @@ jobs:
       # which has only `[workspace.package]`. The cargo-workspace plugin
       # would replace every crate's `version.workspace = true` with a
       # hardcoded version. Hence "simple".
-      - uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
+      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # v5.0.2
         id: release-please
         if: steps.still-current.outputs.current == 'true'
         with:
