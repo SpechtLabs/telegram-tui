@@ -1,5 +1,45 @@
 # Changelog
 
+## [0.2.3](https://github.com/SpechtLabs/telegram-tui/compare/v0.2.2...v0.2.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update opentelemetry stack to v0.33.1 ([#39](https://github.com/SpechtLabs/telegram-tui/issues/39)) ([d536022](https://github.com/SpechtLabs/telegram-tui/commit/d5360221d04d3cd8d5f68737467ba33de6df18b8))
+* **deps:** update rust crate jiff to v0.2.40 ([#139](https://github.com/SpechtLabs/telegram-tui/issues/139)) ([d888d58](https://github.com/SpechtLabs/telegram-tui/commit/d888d588d85ec8e7e23c18c8ce94f2d832d5de1e))
+* **deps:** update rust crate jiff to v0.2.41 ([#141](https://github.com/SpechtLabs/telegram-tui/issues/141)) ([10a1e33](https://github.com/SpechtLabs/telegram-tui/commit/10a1e33ef1660c5a369a312d2a3e643f99342acc))
+* **deps:** update rust crate jiff to v0.2.42 ([#146](https://github.com/SpechtLabs/telegram-tui/issues/146)) ([e3963bc](https://github.com/SpechtLabs/telegram-tui/commit/e3963bca6a8b8b65f434262d0c20cde8808db8b3))
+* **deps:** update rust crate jiff to v0.2.43 ([#155](https://github.com/SpechtLabs/telegram-tui/issues/155)) ([91d6c6f](https://github.com/SpechtLabs/telegram-tui/commit/91d6c6f2066220bc42e84532c944c2cc92dc7ae9))
+* **deps:** update rust crate lru to v0.19.0 ([#75](https://github.com/SpechtLabs/telegram-tui/issues/75)) ([c4b8455](https://github.com/SpechtLabs/telegram-tui/commit/c4b8455d2f2021856336e2bb89b345eb37fd2967))
+* **deps:** update rust crate lru to v0.19.1 ([#177](https://github.com/SpechtLabs/telegram-tui/issues/177)) ([c5a1b0b](https://github.com/SpechtLabs/telegram-tui/commit/c5a1b0bf181a71cae076ce854b5dd8ff1b0c9dcd))
+* **deps:** update rust crate serde_json to v1.0.156 ([#227](https://github.com/SpechtLabs/telegram-tui/issues/227)) ([1525a73](https://github.com/SpechtLabs/telegram-tui/commit/1525a73ed7ab10cf1a2e4d8ad6ef0b350a223588))
+* **deps:** update rust crate serde_json to v1.0.157 ([#229](https://github.com/SpechtLabs/telegram-tui/issues/229)) ([c057ad7](https://github.com/SpechtLabs/telegram-tui/commit/c057ad7d15c0659e654ad4a970913fbf18003f1e))
+* **deps:** update rust crate sha2 to v0.11.1 ([#54](https://github.com/SpechtLabs/telegram-tui/issues/54)) ([dd306fa](https://github.com/SpechtLabs/telegram-tui/commit/dd306fa19f4fd86860d3fc465f2e33cbfaf8ef5e))
+* **deps:** update rust crate sha2 to v0.11.2 ([#192](https://github.com/SpechtLabs/telegram-tui/issues/192)) ([f206049](https://github.com/SpechtLabs/telegram-tui/commit/f2060495b973e024a2dd1026f6acf82a0637f06c))
+* **deps:** update rust crate sha2 to v0.11.3 ([#205](https://github.com/SpechtLabs/telegram-tui/issues/205)) ([852317c](https://github.com/SpechtLabs/telegram-tui/commit/852317c7cb2b26f49c6e4a7ad76ec20e6ee62187))
+* **deps:** update rust crate tokio to v1.54.2 ([#247](https://github.com/SpechtLabs/telegram-tui/issues/247)) ([853cea0](https://github.com/SpechtLabs/telegram-tui/commit/853cea0e2969aa9901a069740413896803af6550))
+* **deps:** update rust crate toml to v1.1.7 ([#33](https://github.com/SpechtLabs/telegram-tui/issues/33)) ([dec8e27](https://github.com/SpechtLabs/telegram-tui/commit/dec8e27b5d260c6a6317696b5dda1600434ff679))
+* **deps:** update rust crate toml to v1.1.8 ([#37](https://github.com/SpechtLabs/telegram-tui/issues/37)) ([c4451b2](https://github.com/SpechtLabs/telegram-tui/commit/c4451b28759258acacbc40c34d13d7747c748d9f))
+* **deps:** update rust crate toml to v1.2.0 ([#125](https://github.com/SpechtLabs/telegram-tui/issues/125)) ([d5c73af](https://github.com/SpechtLabs/telegram-tui/commit/d5c73af1033101fa065357959d99efd564ba174f))
+* **deps:** update rust crate toml to v1.2.1 ([#133](https://github.com/SpechtLabs/telegram-tui/issues/133)) ([1271412](https://github.com/SpechtLabs/telegram-tui/commit/12714129b0c8881488e742a7e769a3ec1400f0f9))
+* **deps:** update rust crate toml to v1.2.2 ([#178](https://github.com/SpechtLabs/telegram-tui/issues/178)) ([fec5ed3](https://github.com/SpechtLabs/telegram-tui/commit/fec5ed32b3d9674b549ba51807cfb2d224f8b7cb))
+* **deps:** update rust crates ([#105](https://github.com/SpechtLabs/telegram-tui/issues/105)) ([984c649](https://github.com/SpechtLabs/telegram-tui/commit/984c64983ede059380babe93748b043c1b61a0d6))
+* **deps:** update rust crates ([#122](https://github.com/SpechtLabs/telegram-tui/issues/122)) ([b9fbbd2](https://github.com/SpechtLabs/telegram-tui/commit/b9fbbd2935bb6cae9809244d5b823201fc1247c3))
+* **deps:** update rust crates ([#163](https://github.com/SpechtLabs/telegram-tui/issues/163)) ([83f0f36](https://github.com/SpechtLabs/telegram-tui/commit/83f0f365d6fb392acc07c273185c30a799501301))
+* **deps:** update rust crates ([#169](https://github.com/SpechtLabs/telegram-tui/issues/169)) ([01ba0ed](https://github.com/SpechtLabs/telegram-tui/commit/01ba0edc1c702011d4b4c09cfd8dbeaa3a2d93b2))
+* **deps:** update rust crates ([#187](https://github.com/SpechtLabs/telegram-tui/issues/187)) ([64b99d9](https://github.com/SpechtLabs/telegram-tui/commit/64b99d9bd9193109d457e9e77cbcecb0a47e7664))
+* **deps:** update rust crates ([#21](https://github.com/SpechtLabs/telegram-tui/issues/21)) ([9c97b4d](https://github.com/SpechtLabs/telegram-tui/commit/9c97b4d0b762f9a9888ccd6d5e60e3f2580315a7))
+* **deps:** update rust crates ([#236](https://github.com/SpechtLabs/telegram-tui/issues/236)) ([558d24b](https://github.com/SpechtLabs/telegram-tui/commit/558d24b40328e70aabd4c9c4bf4297067c53e39b))
+* **deps:** update rust crates ([#239](https://github.com/SpechtLabs/telegram-tui/issues/239)) ([9859ebc](https://github.com/SpechtLabs/telegram-tui/commit/9859ebcf746074b941723727c34a4ce704e9002b))
+* **deps:** update rust crates ([#65](https://github.com/SpechtLabs/telegram-tui/issues/65)) ([0113bb5](https://github.com/SpechtLabs/telegram-tui/commit/0113bb550bfbce81277f3f020722df9922f14d78))
+* **deps:** update rust crates ([#80](https://github.com/SpechtLabs/telegram-tui/issues/80)) ([0151e7c](https://github.com/SpechtLabs/telegram-tui/commit/0151e7cc14fe93c6f37c45a18badd67f8662704c))
+* **deps:** update tracing-batteries digest to 0067175 ([#112](https://github.com/SpechtLabs/telegram-tui/issues/112)) ([2b2c8b8](https://github.com/SpechtLabs/telegram-tui/commit/2b2c8b85a5b69cf9ceb65b7123a7730bdac94e0c))
+* **deps:** update tracing-batteries digest to 47fab0c ([#220](https://github.com/SpechtLabs/telegram-tui/issues/220)) ([b633fc3](https://github.com/SpechtLabs/telegram-tui/commit/b633fc3dfcc3c00ab0347446cc8a869e75ca68d0))
+* **deps:** update tracing-batteries digest to 72d57e5 ([#59](https://github.com/SpechtLabs/telegram-tui/issues/59)) ([3ffa792](https://github.com/SpechtLabs/telegram-tui/commit/3ffa7925d8226ff0bac7c46513e7be9f8fb9a85d))
+* **deps:** update tracing-batteries digest to 95d2aee ([#148](https://github.com/SpechtLabs/telegram-tui/issues/148)) ([63aa88b](https://github.com/SpechtLabs/telegram-tui/commit/63aa88b4a0e3a31c27d625fbe697bdb0e993779b))
+* **deps:** update tracing-batteries digest to a8c13c3 ([#101](https://github.com/SpechtLabs/telegram-tui/issues/101)) ([a1c2aa2](https://github.com/SpechtLabs/telegram-tui/commit/a1c2aa218092be8f4199102d0dcf85de14342a50))
+* **deps:** update tracing-batteries digest to e288d2b ([#200](https://github.com/SpechtLabs/telegram-tui/issues/200)) ([549ac55](https://github.com/SpechtLabs/telegram-tui/commit/549ac550b673288fa2f7ac530e21c854aaf41955))
+
 ## [0.2.2](https://github.com/SpechtLabs/telegram-tui/compare/v0.2.1...v0.2.2) (2026-10-06)
 
 
