@@ -32,9 +32,9 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 toml = "=1.2.3"
 tracing = { workspace = true }
-tracing-subscriber = { version = "=0.3.23", features = ["env-filter", "registry"] }
-tracing-appender = "=0.2.5"
-tracing-batteries = { git = "https://github.com/sierrasoftworks/tracing-batteries-rs.git", rev = "cc8b88a88852c7c7e12e1879b5fb4d313dae5b06", default-features = false, features = ["sentry", "human_errors"] }
+tracing-subscriber = { version = "=0.3.24", features = ["env-filter", "registry"] }
+tracing-appender = "=0.2.6"
+tracing-batteries = { git = "https://github.com/sierrasoftworks/tracing-batteries-rs.git", rev = "974968a7b9e90d3f78e266949d3d85b24d7e9b62", default-features = false, features = ["sentry", "human_errors"] }
 # Named directly only to turn features on. `tracing-batteries` depends on
 # sentry with `default-features = false`, which drops `panic`, `backtrace`,
 # `contexts` and `debug-images` — i.e. everything that makes a *crash*
