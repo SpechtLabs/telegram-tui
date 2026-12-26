@@ -5549,7 +5549,7 @@ dependencies = [
 
 [[package]]
 name = "tgt-app"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "arboard",
  "async-trait",
@@ -5589,7 +5589,7 @@ dependencies = [
 
 [[package]]
 name = "tgt-core"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "async-trait",
  "hmac",
@@ -5605,7 +5605,7 @@ dependencies = [
 
 [[package]]
 name = "tgt-ui"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "crossterm",
  "image",
