@@ -288,6 +288,11 @@ description = "Build the documentation website (the docs workflow's second job)"
 depends = ["docs-install-script", "docs-copy-demo-cast"]
 run = "cd docs && bun install --frozen-lockfile && bun run build"
 
+[tasks.docs-check]
+description = "Open every built documentation page in Chrome and fail on script errors (CHROME= sets the path)"
+dir = "docs"
+run = "bun check-pages.ts"
+
 # Pins without moving versions; Renovate moves them afterwards. StaticPages-Upload
 # tracks its main branch, pinned by hand like in the other SpechtLabs repos.
 [tasks.update-gha]
