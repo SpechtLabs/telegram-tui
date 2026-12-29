@@ -1,5 +1,6 @@
 ---
 title: Why chat order mirrors TDLib
+permalink: /understanding/chat-order/
 createTime: 2026/07/31 10:00:00
 ---
 

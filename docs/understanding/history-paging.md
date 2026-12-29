@@ -1,5 +1,6 @@
 ---
 title: How history paging survives TDLib
+permalink: /understanding/history-paging/
 createTime: 2026/07/31 10:00:00
 ---
 

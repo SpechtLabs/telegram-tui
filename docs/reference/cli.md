@@ -1,5 +1,6 @@
 ---
 title: CLI Reference
+permalink: /reference/cli/
 createTime: 2026/07/31 10:00:00
 ---
 

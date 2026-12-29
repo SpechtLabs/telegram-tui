@@ -1,5 +1,6 @@
 ---
 title: What tgt is
+permalink: /getting-started/overview/
 createTime: 2026/07/31 10:00:00
 ---
 

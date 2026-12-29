@@ -1,5 +1,6 @@
 ---
 title: API credentials
+permalink: /getting-started/api-credentials/
 createTime: 2026/07/31 10:00:00
 ---
 

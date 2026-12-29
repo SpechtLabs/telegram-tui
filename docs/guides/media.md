@@ -1,5 +1,6 @@
 ---
 title: Media, downloads & inline images
+permalink: /guides/media/
 createTime: 2026/07/31 10:00:00
 ---
 

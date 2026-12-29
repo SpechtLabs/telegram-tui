@@ -1,5 +1,6 @@
 ---
 title: Themes
+permalink: /guides/themes/
 createTime: 2026/07/31 10:00:00
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Using the mouse
+permalink: /guides/mouse/
 createTime: 2026/07/31 10:00:00
 ---
 
