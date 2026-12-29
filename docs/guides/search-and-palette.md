@@ -1,5 +1,6 @@
 ---
 title: Search & the command palette
+permalink: /guides/search-and-palette/
 createTime: 2026/07/31 10:00:00
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: Telemetry controls
+permalink: /guides/telemetry/
 createTime: 2026/07/31 10:00:00
 ---
 

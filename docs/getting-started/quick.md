@@ -1,5 +1,6 @@
 ---
 title: Quick Start
+permalink: /getting-started/quick/
 createTime: 2026/07/31 10:00:00
 ---
 

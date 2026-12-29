@@ -1,5 +1,6 @@
 ---
 title: Selection mode & chips
+permalink: /guides/selection-mode/
 createTime: 2026/07/31 10:00:00
 ---
 

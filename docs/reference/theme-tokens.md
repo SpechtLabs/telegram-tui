@@ -1,5 +1,6 @@
 ---
 title: Theme tokens
+permalink: /reference/theme-tokens/
 createTime: 2026/07/31 10:00:00
 ---
 

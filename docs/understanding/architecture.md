@@ -1,5 +1,6 @@
 ---
 title: The shape of the app
+permalink: /understanding/architecture/
 createTime: 2026/07/31 10:00:00
 ---
 

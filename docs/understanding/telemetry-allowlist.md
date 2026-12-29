@@ -1,5 +1,6 @@
 ---
 title: Telemetry by construction
+permalink: /understanding/telemetry-allowlist/
 createTime: 2026/07/31 10:00:00
 ---
 
@@ -15,7 +16,7 @@ For the practical controls, see [Telemetry controls](../guides/telemetry.md). Th
 
 Not "aren't", not "shouldn't be". Cannot.
 
-The qualifier is doing real work and it was added deliberately. `tgt` also sends crash reports, which are governed by nothing on this page; [what the proof doesn't cover](#what-the-proof-doesnt-cover) is the section that says so, and it's worth reading before you take the sentence above as a claim about the whole client.
+The qualifier is doing real work and it was added deliberately. `tgt` also sends crash reports, which are governed by nothing on this page; [what the proof does not cover](#what-the-proof-does-not-cover) is the section that says so, and it's worth reading before you take the sentence above as a claim about the whole client.
 
 ## Layer 1: the event type can't hold free text
 
@@ -119,7 +120,7 @@ The consent screen swallows every key except quit rather than passing unrecognis
 
 The gate condition is replicated in the test, plus a source-text canary that greps `main.rs` for the literal lines. The test's own doc block is honest about what it can't prove: a change that moved exporter construction *earlier* than the consent check would break that first part and neither of the others.
 
-## What the proof doesn't cover
+## What the proof does not cover
 
 Everything above is about one of the two ways data leaves this client. The other is crash reporting, and none of it applies there.
 
