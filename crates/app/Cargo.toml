@@ -75,7 +75,7 @@ opentelemetry-otlp = { version = "=0.33.1", default-features = false, features =
 opentelemetry-appender-tracing = "=0.33.1"
 # Not used directly: it pins the TLS backend for the OTLP exporter's blocking
 # HTTP client, which otherwise cannot talk to an https collector.
-reqwest = { version = "=0.13.5", default-features = false, features = ["blocking", "rustls"] }
+reqwest = { version = "=0.13.6", default-features = false, features = ["blocking", "rustls"] }
 
 # Wayland clipboard, which is not one of arboard's default features. Without it
 # arboard only speaks X11, so a pure Wayland session with no XWayland has no
