@@ -609,7 +609,9 @@ jobs:
           set -euo pipefail
           current_version=""
           if [ -f tap/Formula/tgt.rb ]; then
-            current_version="$(sed -n 's/^ *version "\(.*\)"$/\1/p' tap/Formula/tgt.rb)"
+            # From the download URL: the formula has no version line, because
+            # Homebrew calls one that the URL already has redundant.
+            current_version="$(sed -n '/\/releases\/download\/v/{s|.*/releases/download/v\([^/]*\)/.*|\1|p;q;}' tap/Formula/tgt.rb)"
           fi
           this_version="${TAG#v}"
           if [ -z "$current_version" ] ||
