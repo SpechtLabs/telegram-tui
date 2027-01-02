@@ -64,7 +64,7 @@ jobs:
       # markdownlint-cli2 is an npm package, and mise installs it with the
       # node .mise.toml pins, so node comes first.
       - name: Set up mise
-        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
         with:
           version: ${{ env.MISE_VERSION }}
           install_args: node markdownlint-cli2
@@ -84,7 +84,7 @@ jobs:
       # docs-install-script and docs-copy-demo-cast, so the deployed site had
       # neither install.sh nor demo.cast, and both URLs 404ed in production.
       - name: Set up mise
-        uses: jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59 # v5.9.0
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
         with:
           version: ${{ env.MISE_VERSION }}
           install_args: bun
